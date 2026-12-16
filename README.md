@@ -12,7 +12,7 @@
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
-just a person who got into oss after having great experience with fedora after switching from linux
+just a person who got into oss after having great experience with fedora after switching from windows to linux
 
 ## What I'm working on
 
