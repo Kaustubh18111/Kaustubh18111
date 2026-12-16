@@ -12,7 +12,7 @@
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
-I contribute to [Packit](https://github.com/packit), which builds Fedora packages from upstream releases, and to [Ceph](https://github.com/ceph/ceph), where I work on `ceph-volume`. Fedora is also what runs on my own laptop.
+just a person who got into oss after having great experience with fedora after switching from linux
 
 ## What I'm working on
 
